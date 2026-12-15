@@ -1573,16 +1573,10 @@ The deadline for the next shortlisting round has not been announced on the hacka
 ## 24. Team
 
 Four members, as the hackathon rules require.
-
-| Name | Role in the build |
-|---|---|
-| *(add)* | **Engine:** ledger, escrow, lanes and batching, pricing and market, property tests, adversary simulator |
-| *(add)* | **Front end:** lane account book, keypad-phone emulator, captain and driver app, consoles, batch checker |
-| *(add)* | **Intelligence:** voice-to-ledger parser, demand and tipping points, agent crew, seeding |
-| *(add)* | **Field & ops:** Village Twin, fulfilment, unit-economics drawer, field visits and quotes, deck and demo script |
-
----
-
+NEHAL V K
+MOHITH G
+PRASAD P HEGDE
+SULAGNA 
 ## 25. References
 
 **Research and data**
